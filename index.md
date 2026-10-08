@@ -1,10 +1,10 @@
 # Pavel Liashkov
 
-Senior Backend Engineer | Python Expert | AI/ML Engineer
+Senior Backend Engineer | AI/ML Engineer | Python Expert | 2.4M+ PyPI Downloads
 
 - [LinkedIn](https://www.linkedin.com/in/liashkov/)
 - [GitHub](https://github.com/bigbag)
-- [Kaggle](https://www.kaggle.com/bigbag1983) (Competitions Expert, top 1.4%)
+- [Kaggle](https://www.kaggle.com/bigbag1983) (Competitions Expert, top 1.1%)
 - [Credly](https://www.credly.com/users/pavel-liashkov/badges#credly)
 - [LeetCode](https://leetcode.com/u/bigbag/)
 
@@ -100,9 +100,9 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 ## Open Source Contributions
 
 ### E-Paper Reader Projects
-- [papyrix-reader](https://github.com/bigbag/papyrix-reader): TeX-quality justified text on a ~380KB ESP32-C3 e-reader. Open-source firmware for Xteink X4/X3 (EPUB 2/3, FB2, HTML, Markdown, TXT, XTC/XTCH) with Knuth-Plass line breaking, hyphenation in 7 languages, Arabic RTL/Thai/CJK rendering, streaming fonts (25KB LRU vs 70KB), Calibre wireless sync. C++20 on PlatformIO/FreeRTOS. 478 stars
-- [epub-to-xtc-converter](https://github.com/bigbag/epub-to-xtc-converter): Browser-based EPUB to XTC/XTCH converter with CREngine WASM rendering, batch processing, 42 languages, Floyd-Steinberg dithering via Web Workers. 135 stars
-- [papyrix-flasher](https://github.com/bigbag/papyrix-flasher): Cross-platform Go flasher for ESP32-C3 firmware with SLIP framing, zlib compression, and auto-detection. 25 stars
+- [papyrix-reader](https://github.com/bigbag/papyrix-reader): Open-source firmware for Xteink X3, X4, X4 Pro, and X4 v2 Classic on ESP32-C3/S3 (~380KB RAM on C3). EPUB 2/3, FB2, HTML, Markdown, TXT, XTC/XTCH support with Knuth-Plass line breaking, hyphenation in 7 languages, Arabic RTL/Thai/CJK rendering, streaming fonts (25KB LRU vs 70KB). Calibre wireless sync, LocalSend transfers, and AirPrint-compatible network printing. C++20 on PlatformIO/FreeRTOS. 493 stars
+- [epub-to-xtc-converter](https://github.com/bigbag/epub-to-xtc-converter): Browser and Node.js CLI EPUB optimizer and XTC/XTCH converter with CREngine WASM rendering, batch processing, hyphenation in 42 languages, Floyd-Steinberg dithering via Web Workers. 136 stars
+- [papyrix-flasher](https://github.com/bigbag/papyrix-flasher): Cross-platform Go flasher for ESP32-C3/S3 firmware with SLIP framing, zlib compression, auto-detection, and firmware/device MCU validation. 25 stars
 
 ### Popular Python Libraries (2.4M+ total downloads, 220K+ monthly)
 - [starlette-request-id](https://github.com/bigbag/starlette-request-id): ASGI middleware for request tracing with automatic ID generation and context propagation across async operations. [120K downloads/month](https://clickpy.clickhouse.com/dashboard/starlette-request-id), 1.4M total
@@ -112,6 +112,9 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 ### AI/ML Tools
 - [microrag](https://github.com/bigbag/microrag): RAG library with ONNX embeddings, DuckDB storage, and hybrid search (semantic + BM25 + FTS)
 - [tknpack](https://github.com/bigbag/tknpack): Token-optimized Pydantic serialization (TOON/PLOON), up to 60% fewer LLM tokens vs JSON with full round-trip fidelity
+- [pi-ml](https://github.com/bigbag/pi-ml): TypeScript ML research toolkit for the pi coding agent. Tracks experiments and artifacts, profiles datasets, manages cross-validation, checks data leakage, and searches ArXiv and the web
+- [mcpsnag](https://github.com/bigbag/mcpsnag): Go CLI for testing and debugging MCP servers over HTTP with automatic initialization, reusable sessions, and SSE streaming
+- [lfsnag](https://github.com/bigbag/lfsnag): Go CLI that saves Pydantic Logfire traces to SQLite for offline SQL queries and reports slow spans and exceptions
 - [mva-hackathon-2026](https://github.com/bigbag/mva-hackathon-2026): SageBio/MVA rare-disease hackathon (2026). Track 1 variant prediction scored 100.0 rank points (F-max 1.000) and identified the causal BUB1B variant pair
 
 ---
@@ -138,9 +141,10 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 
 ## Kaggle
 
-- [Competitions Expert](https://www.kaggle.com/bigbag1983): top 1.4% (rank 3,046 of 217,555; 1,712 highest)
-- 4 bronze medals: ARC-AGI (2026 NeuroGolf Championship), fraud detection (IEEE-CIS, 2019), credit risk (Home Credit, 2018), housing prices (Sberbank, 2017)
-- 51 competitions, all solo
+- [Competitions Expert](https://www.kaggle.com/bigbag1983): top 1.1% (rank 2,400 of 217,467; best rank 1,712), checked October 2026
+- 5 bronze medals: cell tracking (Biohub), ARC-AGI (2026 NeuroGolf Championship), fraud detection (IEEE-CIS), credit risk (Home Credit), housing prices (Sberbank)
+- [Biohub - Cell Tracking During Development](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development): 261st of 3,947 teams (top 6.6%)
+- 53 listed competitions: 42 completed and 11 active
 
 ---
 
