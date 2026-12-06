@@ -4,7 +4,7 @@ Senior Backend Engineer | AI/ML Engineer | Python Expert | 2.4M+ PyPI Downloads
 
 - [LinkedIn](https://www.linkedin.com/in/liashkov/)
 - [GitHub](https://github.com/bigbag)
-- [Kaggle](https://www.kaggle.com/bigbag1983) (Competitions Expert, top 1.1%)
+- [Kaggle](https://www.kaggle.com/bigbag1983) (Competitions Expert, top 1%)
 - [Credly](https://www.credly.com/users/pavel-liashkov/badges#credly)
 - [LeetCode](https://leetcode.com/u/bigbag/)
 
@@ -24,11 +24,12 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 - **Protocols**: gRPC, REST, GraphQL, Protocol Buffers, MCP (Model Context Protocol), AG-UI
 
 ### AI/ML & Data Science
-- **LLM Integration**: PydanticAI, OpenAI GPT, Anthropic Claude, prompt engineering, function calling
-- **Agentic Systems**: Multi-agent pipelines, MCP tool servers, agentic workflows, LLM evaluation
-- **ML Frameworks**: PyTorch, Sentence-Transformers, BERT, KeyBERT
+- **LLM Integration**: Large language models (LLMs), PydanticAI, OpenAI GPT, Anthropic Claude, DeepSeek, prompt engineering, function calling
+- **Agentic Systems**: Multi-agent pipelines, FastMCP, MCP tool servers, agentic workflows, LLM evaluation, groundedness checks
+- **ML Frameworks**: PyTorch, Sentence-Transformers, BERT, KeyBERT, FastEmbed
 - **Optimization**: ONNX Runtime (INT8/AVX512 quantization), CPU-optimized inference
-- **RAG Systems**: Vector embeddings, semantic search, pgvector, DuckDB VSS, hybrid search (HNSW + BM25)
+- **Applied ML**: Keyword relevance scoring, keyword suggestions, bid optimization
+- **RAG Systems**: Vector embeddings, semantic search, pgvector, DuckDB VSS, hybrid search (HNSW + BM25 + FTS)
 - **NLP**: NLTK, language detection, multilingual models
 
 ### Databases & Storage
@@ -37,7 +38,7 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 - **Data Warehouses**: Snowflake, StarRocks (OLAP), BigQuery
 
 ### Cloud & Infrastructure
-- **AWS**: ECS, EC2, RDS, S3, CloudWatch, IAM, Bedrock
+- **Amazon Web Services (AWS)**: ECS, EC2, RDS, S3, CloudWatch, IAM, Bedrock
 - **Containers & Deployment**: Kubernetes (CKA certified), Docker, Helm, Werf
 - **Workflow**: Apache Airflow (certified), Celery, RabbitMQ, streaq
 - **CI/CD**: Jenkins, GitHub Actions, GitLab CI/CD, ArgoCD
@@ -51,13 +52,13 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 ### Security & Authentication
 - **Secrets Management**: HashiCorp Vault, Kubernetes service accounts
 - **Cryptography**: RSA/AES hybrid encryption, JWT tokens, JWS/JWE
-- **Compliance**: PCI DSS, authentication/authorization systems
+- **Authentication & Compliance**: OAuth 2.0, OpenID Connect (OIDC), Auth0, PCI DSS, authentication/authorization systems
 
 ### Additional Technologies
 - **Message Queues**: Kafka, RabbitMQ, Redis Streams
 - **Browser Automation**: Playwright
 - **API Integration**: Apple Search Ads, Google Cloud Platform, OpenAI, Anthropic
-- **Data Processing**: Pandas, Polars, PyArrow
+- **Data Processing**: Pandas, Polars, PyArrow, SQLAlchemy, Alembic
 
 ---
 
@@ -66,13 +67,14 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 ### Backend Engineer, SplitMetrics
 *July 2022 – Present*
 
-- Led development of the multi-agent LLM research system: PydanticAI Planner, 21 Skill Agents, Finalizer; parallel execution, AG-UI SSE streaming. It serves competitive intelligence over App Store data
-- Built the Deep Search pipeline with 4 autonomous agents on a streaq Redis task queue. The Evaluator stops the loop when its confidence plateaus and plan steps are covered. If an agent fails, the report still contains the available results
-- 53-tool FastMCP server with a RAG layer: pgvector semantic search, DuckDB VSS with ONNX embeddings, hybrid HNSW + BM25 + FTS. Query latency stays under 100ms (INT8 quantization)
-- Ran Snowflake, StarRocks, and Airflow data pipelines at 200M+ records/day with 99.9% uptime
-- Built a BERT + ONNX keyword analysis service. It responds in under one second at 5K+ req/s
-- Added offline LLM evaluation (deterministic checks, subjective judge, groundedness scoring) and a memory extraction service that rejects hallucinated app IDs and names
-- Managed AWS (ECS, RDS, S3, Bedrock), Kubernetes, and Jenkins CI/CD. Configured multi-provider LLM routing across OpenRouter, DeepSeek, and Ollama
+- Led development of a 21-agent LLM research system in Python/PydanticAI for App Store competitive intelligence; parallel execution, AG-UI SSE streaming, and run cancellation
+- Built a 53-tool FastMCP service with RAG over pgvector and DuckDB VSS; hybrid HNSW + BM25 + FTS retrieval and INT8-quantized ONNX embeddings keep queries under 100 ms
+- Scheduled Deep Search runs four agents on streaq/Redis with retries and partial results
+- Implemented OAuth 2.0/OpenID Connect authentication with Auth0, JWT/JWKS, and org access controls
+- Offline LLM evaluation combines deterministic checks, an LLM judge, and groundedness scoring against tool-returned data; memory extraction rejects unsupported app IDs and names
+- Built BERT/ONNX keyword analysis with sub-second responses at 5K+ requests/s; added PyTorch sentence-embedding relevance services and configurable bid-optimization runs over BigQuery data
+- Airflow pipelines (Snowflake/StarRocks/BigQuery) process 200M+ records/day at 99.9% uptime
+- Run services on AWS (ECS, RDS, S3, Bedrock) and Kubernetes with Jenkins CI/CD; LLM traffic routes across OpenRouter, DeepSeek, and Ollama with automatic fallback
 
 ### Senior Software Engineer, Exness
 *August 2016 – April 2022*
@@ -99,22 +101,23 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 
 ## Open Source Contributions
 
-### E-Paper Reader Projects
-- [papyrix-reader](https://github.com/bigbag/papyrix-reader): Open-source firmware for Xteink X3, X4, X4 Pro, and X4 v2 Classic on ESP32-C3/S3 (~380KB RAM on C3). EPUB 2/3, FB2, HTML, Markdown, TXT, XTC/XTCH support with Knuth-Plass line breaking, hyphenation in 7 languages, Arabic RTL/Thai/CJK rendering, streaming fonts (25KB LRU vs 70KB). Calibre wireless sync, LocalSend transfers, and AirPrint-compatible network printing. C++20 on PlatformIO/FreeRTOS. 493 stars
-- [epub-to-xtc-converter](https://github.com/bigbag/epub-to-xtc-converter): Browser and Node.js CLI EPUB optimizer and XTC/XTCH converter with CREngine WASM rendering, batch processing, hyphenation in 42 languages, Floyd-Steinberg dithering via Web Workers. 136 stars
-- [papyrix-flasher](https://github.com/bigbag/papyrix-flasher): Cross-platform Go flasher for ESP32-C3/S3 firmware with SLIP framing, zlib compression, auto-detection, and firmware/device MCU validation. 25 stars
+### Embedded Firmware & Tools
+- [papyrix-reader](https://github.com/bigbag/papyrix-reader): C++20 e-reader firmware for ESP32-C3/S3 with Xteink and Seeed reTerminal Sticky targets. Reads EPUB, FB2, Markdown, and other formats with Knuth-Plass line breaking and Arabic/Thai/CJK text layout. Touch controls, SD-card updates, Calibre, LocalSend, and AirPrint-compatible printing. 524 stars
+- [papwick](https://github.com/bigbag/papwick): C++ app platform for M5Stack TriviaPOD (ESP32-S3) with 13 apps, AMOLED touch UI, Wi-Fi voice chat, and power management
+- [epub-to-xtc-converter](https://github.com/bigbag/epub-to-xtc-converter): Browser and Node.js CLI EPUB optimizer and XTC/XTCH converter. CREngine WASM rendering, batch conversion, image optimization, and hyphenation in 42 languages. 139 stars
+- [papyrix-flasher](https://github.com/bigbag/papyrix-flasher): Go CLI for flashing ESP32-C3/S3 firmware. Implements the Espressif ROM protocol with automatic device detection, image validation, and MCU mismatch checks. 25 stars
 
 ### Popular Python Libraries (2.4M+ total downloads, 220K+ monthly)
-- [starlette-request-id](https://github.com/bigbag/starlette-request-id): ASGI middleware for request tracing with automatic ID generation and context propagation across async operations. [120K downloads/month](https://clickpy.clickhouse.com/dashboard/starlette-request-id), 1.4M total
-- [request-id-helper](https://github.com/bigbag/request-id-helper): Thread-safe request ID tracking with decorator-based integration and automatic injection for cross-service tracing. [100K downloads/month](https://clickpy.clickhouse.com/dashboard/request-id-helper), 970K total
-- [starlette-i18n](https://github.com/bigbag/starlette-i18n): An internationalization middleware for Starlette. It integrates gettext/Babel and detects the locale automatically
+- [starlette-request-id](https://github.com/bigbag/starlette-request-id): Pure ASGI middleware for Starlette with request-ID generation, context propagation, and response headers. [120K downloads/month](https://clickpy.clickhouse.com/dashboard/starlette-request-id), 1.4M total
+- [request-id-helper](https://github.com/bigbag/request-id-helper): Context-local request IDs for Python logging and async tasks, with scope cleanup on completion, errors, and cancellation. [100K downloads/month](https://clickpy.clickhouse.com/dashboard/request-id-helper), 970K total
+- [starlette-i18n](https://github.com/bigbag/starlette-i18n): gettext localization for Starlette with language negotiation and per-request locale isolation
 
-### AI/ML Tools
-- [microrag](https://github.com/bigbag/microrag): RAG library with ONNX embeddings, DuckDB storage, and hybrid search (semantic + BM25 + FTS)
+### AI/ML & Developer Tools
+- [microrag](https://github.com/bigbag/microrag): Python RAG library with ONNX embeddings, read-only SQLite snapshots, memory-mapped vectors, and semantic/BM25 search
 - [tknpack](https://github.com/bigbag/tknpack): Token-optimized Pydantic serialization (TOON/PLOON), up to 60% fewer LLM tokens vs JSON with full round-trip fidelity
 - [pi-ml](https://github.com/bigbag/pi-ml): TypeScript ML research toolkit for the pi coding agent. Tracks experiments and artifacts, profiles datasets, manages cross-validation, checks data leakage, and searches ArXiv and the web
-- [mcpsnag](https://github.com/bigbag/mcpsnag): Go CLI for testing and debugging MCP servers over HTTP with automatic initialization, reusable sessions, and SSE streaming
-- [lfsnag](https://github.com/bigbag/lfsnag): Go CLI that saves Pydantic Logfire traces to SQLite for offline SQL queries and reports slow spans and exceptions
+- [mcpsnag](https://github.com/bigbag/mcpsnag): Go CLI for MCP server testing over HTTP, with session reuse, SSE streaming, and Claude Code/Codex integrations
+- [lfsnag](https://github.com/bigbag/lfsnag): Go CLI for Pydantic Logfire trace analysis: offline SQLite queries, slow spans, exceptions, and Claude Code/Codex integrations
 - [mva-hackathon-2026](https://github.com/bigbag/mva-hackathon-2026): SageBio/MVA rare-disease hackathon (2026). Track 1 variant prediction scored 100.0 rank points (F-max 1.000) and identified the causal BUB1B variant pair
 
 ---
@@ -141,10 +144,11 @@ Senior Backend Engineer with 12+ years building production Python systems on AWS
 
 ## Kaggle
 
-- [Competitions Expert](https://www.kaggle.com/bigbag1983): top 1.1% (rank 2,400 of 217,467; best rank 1,712), checked October 2026
+- [Competitions Expert](https://www.kaggle.com/bigbag1983): top 1% (rank 1,539 of 229,057; best rank 1,525), checked December 2026
+- Silver medal in [ARC Prize 2026 - ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3): 79th of 4,923 teams (top 1.6%)
 - 5 bronze medals: cell tracking (Biohub), ARC-AGI (2026 NeuroGolf Championship), fraud detection (IEEE-CIS), credit risk (Home Credit), housing prices (Sberbank)
 - [Biohub - Cell Tracking During Development](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development): 261st of 3,947 teams (top 6.6%)
-- 53 listed competitions: 42 completed and 11 active
+- 61 listed competitions: 56 completed and 5 active
 
 ---
 
